@@ -1,0 +1,22 @@
+[object]
+glasswall=Glass Wall
+glassdoor=Glass Door
+glasswindow=Glass Window
+glassfloor=Glass Floor (Single Tile)
+glassfloorinterior=Inner Glass Floor
+glassfloorcorner=Corner Glass Floor
+glassfloorinnercorner=Inner Corner Glass Floor
+glassfloorside=Side Glass Floor
+glassfloordoubleside=Double Sided Glass Floor
+glassfloordoublecorner=Double Corner Glass Floor
+glassfloordoubleinnercorner=Double Inner Corner Glass Floor
+glassfloorquadinnercorner=Quad Inner Corner Glass Floor
+glassroof=Glass Roof (Single Tile)
+glassroofinterior=Inner Glass Roof
+glassroofcorner=Corner Glass Roof
+glassroofinnercorner=Inner Corner Glass Roof
+glassroofside=Side Glass Roof
+glassroofdoubleside=Double Sided Glass Roof
+glassroofdoublecorner=Double Corner Glass Roof
+glassroofdoubleinnercorner=Double Inner Corner Glass Roof
+glassroofquadinnercorner=Quad Inner Corner Glass Roof
