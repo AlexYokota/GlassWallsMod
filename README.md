@@ -35,7 +35,6 @@ It started with a request for glass walls to build a greenhouse and grew from th
 - **Light passes through.** Walls and ceilings let light through the way vanilla windows do, so a greenhouse is actually bright inside
 - **Ceilings over water.** Ceiling pieces can be placed on water and shorelines, which allows indoor pools and fishing shacks with a glass roof. Floor pieces cannot
 - **Simple crafting.** Everything is crafted at a workstation from vanilla glass: two for a wall or door, one for every floor and ceiling piece
-- **Breakable.** Floor and ceiling pieces have their own health, show the usual damage overlay and are removed with a pickaxe
 
 ## How it works
 
